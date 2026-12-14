@@ -271,7 +271,7 @@ flowchart LR
 <p align="center">
   <sub>
     Curated and maintained by <strong>MD Anik Hasan (Sawlper)</strong> ·
-    <a href="https://www.mdanikhasan.com">mdanikhasan.com</a>
+    <a href="https://mdanikhasan.com">mdanikhasan.com</a>
   </sub>
 </p>
 
