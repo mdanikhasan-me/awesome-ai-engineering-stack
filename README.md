@@ -230,6 +230,7 @@ flowchart LR
 - [Envoy AI Gateway](https://github.com/envoyproxy/ai-gateway) - Open-source AI gateway built on Envoy Gateway for provider routing, authentication and rate limiting.
 - [Bifrost](https://github.com/maximhq/bifrost) - Apache-2.0 OpenAI-compatible AI gateway with multi-provider routing, failover, load balancing and caching.
 - [Portkey Gateway](https://github.com/Portkey-AI/gateway) - Open-source AI gateway for multi-provider routing, policy controls and guardrail integration.
+- [ai-panel](https://github.com/ai-dashboad/ai-panel) - MIT-licensed, self-hosted AI API gateway in Go and React with OpenAI and Anthropic compatibility, key-pool failover, rate limits, and prepaid usage billing.
 
 ## LLM Evaluation and Benchmarks
 
