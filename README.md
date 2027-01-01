@@ -561,6 +561,7 @@ Open-source tools for building, testing, serving, and running AI systems. Every 
 - [tau2-bench](https://github.com/sierra-research/tau2-bench) - MIT benchmark measuring multi-turn tool-agent-user reliability.
 - [Lighteval](https://github.com/huggingface/lighteval) - MIT lightweight Hugging Face harness for running evals alongside training.
 - [AutoEvals](https://github.com/braintrustdata/autoevals) - MIT scoring helpers for quick offline checks of LLM outputs.
+- [Evalkeeper](https://github.com/seanhudson/evalkeeper) - MIT TypeScript harness that compares models on answer keys a person confirms, with a weekly drift check.
 
 <p align="right"><sub><a href="#contents">Back to contents ↑</a></sub></p>
 
